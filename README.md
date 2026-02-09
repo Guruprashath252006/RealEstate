@@ -43,9 +43,13 @@ Double-click `start_app.bat` in the root folder.
 ## 📦 Installation & Setup
 
 ### Prerequisites
-- Node.js & npm
-- Python 3.8+
-- Clerk Account (for authentication)
+
+Before you begin, ensure you have the following installed:
+- **Node.js** (v16 or higher) & **npm**
+- **Python** (v3.8 or higher)
+- **Git**
+
+You will also need a **Clerk** account for authentication keys.
 
 ### 1. Backend Setup
 
