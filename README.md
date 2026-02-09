@@ -53,34 +53,42 @@ You will also need a **Clerk** account for authentication keys.
 
 ### 1. Backend Setup
 
-1. Navigate to the backend directory:
-   ```bash
-   cd backend
-   ```
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv venv
-   # Windows
-   .\venv\Scripts\activate
-   # Mac/Linux
-   source venv/bin/activate
-   ```
-3. Install dependencies:
-   ```bash
-   pip install django djangorestframework django-cors-headers pillow djangorestframework-simplejwt
-   ```
-4. Run migrations:
-   ```bash
-   python manage.py migrate
-   ```
-5. Data Seeding:
-   ```bash
-   python manage.py seed_listings
-   ```
-6. Start the server:
-   ```bash
-   python manage.py runserver
-   ```
+1.  **Navigate to the backend directory:**
+    ```bash
+    cd backend
+    ```
+
+2.  **Create and activate a virtual environment:**
+    ```bash
+    # Create virtual environment
+    python -m venv venv
+
+    # Activate on Windows
+    .\venv\Scripts\activate
+
+    # Activate on Mac/Linux
+    source venv/bin/activate
+    ```
+
+3.  **Install dependencies:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4.  **Run migrations & seed data:**
+    ```bash
+    # Apply database migrations
+    python manage.py migrate
+
+    # Seed initial data (Creates admin user & sample listings)
+    python manage.py seed_listings
+    ```
+
+5.  **Start the server:**
+    ```bash
+    python manage.py runserver
+    ```
+    The backend will be available at `http://127.0.0.1:8000/`.
 
 ### 2. Frontend Setup
 
