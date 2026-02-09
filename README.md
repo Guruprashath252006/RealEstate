@@ -106,5 +106,4 @@ Double-click `start_app.bat` in the root folder.
 - **Details**: `GET /api/listings/{id}/`
 - **Auth**: `POST /api/auth/login/`, `POST /api/auth/register/`
 
-## 👥 Authors
-- Developed by Antigravity
+
