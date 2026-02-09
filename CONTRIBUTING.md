@@ -1,5 +1,6 @@
 # Contributing to LuxeEstate
 
+
 Thank you for your interest in contributing to LuxeEstate! We welcome contributions from everyone.
 
 ## How to Contribute
