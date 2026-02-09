@@ -92,26 +92,32 @@ You will also need a **Clerk** account for authentication keys.
 
 ### 2. Frontend Setup
 
-1. Navigate to the frontend directory:
-   ```bash
-   cd frontend
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Configure Clerk:
-   - Rename `.env.local.example` (or create `.env.local`)
-   - Add your Clerk Publishable Key:
-     ```
-     VITE_CLERK_PUBLISHABLE_KEY=pk_test_...
-     ```
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
+1.  **Navigate to the frontend directory:**
+    ```bash
+    cd frontend
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Configure Environment:**
+    - Rename `.env.local.example` to `.env.local`.
+    - Add your Clerk Publishable Key:
+      ```
+      VITE_CLERK_PUBLISHABLE_KEY=pk_test_...
+      ```
+
+4.  **Start the development server:**
+    ```bash
+    npm run dev
+    ```
+    The frontend will be available at `http://localhost:5173`.
 
 ## 📡 API Endpoints
+
+The backend exposes the following REST API endpoints:
 
 - **Listings**: `GET /api/listings/`
 - **Search**: `GET /api/listings/search/?keywords=pool&price=500000`
