@@ -1,6 +1,30 @@
-# Real Estate Listings Website
+# LuxeEstate - Real Estate Application
 
 A modern, full-stack real estate application built with React, Django, and PostgreSQL behavior (using SQLite for dev).
+
+## 🚀 One-Click Setup & Run
+
+We have included automated scripts to make setting up and running the project easy.
+
+### 1. First Time Setup
+Run the `setup.bat` file located in the `backend/` folder. This will:
+- Create a Python virtual environment.
+- Install all dependencies.
+- Set up the database.
+- Seed the database with sample listings and users.
+
+**Credentials created:**
+- **Admin:** username: `admin`, password: `password123`
+- **Agent:** username: `agent`, password: `password123`
+
+### 2. Running the App
+Double-click `start_app.bat` in the root folder.
+- This opens two terminal windows (one for backend, one for frontend).
+- Access the app at `http://localhost:5173`.
+
+---
+
+## Manual Setup (If scripts fail)
 
 ## 🚀 Features
 

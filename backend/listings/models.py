@@ -1,9 +1,10 @@
 from django.db import models
 from django.conf import settings
 from django.utils.timezone import now
+from realtors.models import Realtor
 
 class Listing(models.Model):
-    realtor = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.DO_NOTHING)
+    realtor = models.ForeignKey(Realtor, on_delete=models.DO_NOTHING)
     title = models.CharField(max_length=200)
     address = models.CharField(max_length=200)
     city = models.CharField(max_length=100)
